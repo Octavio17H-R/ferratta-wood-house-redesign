@@ -16,7 +16,7 @@ Proyecto de propuesta comercial y catálogo digital multipágina para FERRATTA W
 4. Instala dependencias:
 
 ```powershell
-npm.cmd install
+npm.cmd instal
 ```
 
 5. Inicia el sitio:
