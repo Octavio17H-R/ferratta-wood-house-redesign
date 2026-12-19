@@ -40,19 +40,124 @@ export function CategoryPage({ onQuote }) {
 
 export function CollectionPage({ onQuote }) {
   const { slug } = useParams()
+  const [selectedSample, setSelectedSample] = useState(null)
   const collection = collectionBySlug[slug]
   if (!collection) return <NotFoundInline/>
+
   const category = categoryBySlug[collection.category]
   const models = products.filter((item)=>item.collectionSlug===collection.slug)
+  const gallery = (collection.gallery?.length ? collection.gallery : [collection.image]).filter(Boolean)
+  const namedImageModels = models.filter((model)=>model.image)
+  const samples = namedImageModels.length
+    ? namedImageModels.map((model,index)=>({
+        name: model.name,
+        slug: model.slug,
+        details: model.details || model.specs || '',
+        image: model.image,
+        number: index + 1,
+      }))
+    : gallery.map((image,index)=>({
+        name: `Muestra ${String(index+1).padStart(2,'0')}`,
+        slug: null,
+        details: 'Acabado y textura de la colección',
+        image,
+        number: index + 1,
+      }))
+
+  const heroImage = collection.image || gallery[0] || (collection.category==='madera'?'/images/ferratta-hero.webp':collection.category==='cortinas'?null:'/images/ferratta-dining.webp')
+
   return <main className="page-main">
-    <section className="collection-detail-hero"><div className="collection-detail-copy"><Breadcrumbs items={[{label:'Catálogo',to:'/catalogo'},{label:category?.title,to:`/categoria/${collection.category}`},{label:collection.name}]}/><Eyebrow>{collection.brand} · {category?.title}</Eyebrow><h1>{collection.name}<br/><em>por Ferratta.</em></h1><p>{collection.description}</p><div className="collection-detail-actions"><button className="button button-dark" onClick={()=>onQuote(collection.name)}>Solicitar cotización <Icon name="diagonal" size={15}/></button><a href={collection.originalUrl || '#ficha'} className="text-link" target={collection.originalUrl?'_blank':undefined} rel="noreferrer">Ficha original <Icon name="external" size={14}/></a></div><span className="collection-detail-index">COLECCIÓN / {collection.slug.toUpperCase()}</span></div><div className="collection-detail-image"><ImagePanel src={collection.image || collection.gallery?.[0] || (collection.category==='madera'?'/images/ferratta-hero.webp':collection.category==='cortinas'?null:'/images/ferratta-dining.webp')} alt={`Referencia visual de ${collection.name}`} label="Fotografía de referencia" number="F / 01"/></div></section>
-    <section className="section-wrap collection-content" id="ficha">
-      <div className="collection-description"><Eyebrow>La colección</Eyebrow><h2>La belleza está<br/><em>en los detalles.</em></h2><p>{collection.description}</p>{collection.note&&<div className="editorial-note"><strong>Nota de catálogo</strong><span>{collection.note}</span></div>}</div>
-      <div className="collection-specs"><div className="specs-top"><span>Ficha técnica</span><small>{collection.status}</small></div>{collection.specs.length ? collection.specs.map(([label,value])=><div className="spec-row" key={label}><span>{label}</span><strong>{value}</strong></div>) : <div className="spec-empty">Las especificaciones de esta colección se incorporarán aquí a partir de la ficha técnica oficial.</div>}{collection.material&&<div className="spec-row"><span>Material</span><strong>{collection.material}</strong></div>}{collection.finish&&<div className="spec-row"><span>Acabado</span><strong>{collection.finish}</strong></div>}</div>
+    <section className="collection-detail-hero">
+      <div className="collection-detail-copy">
+        <Breadcrumbs items={[{label:'Catálogo',to:'/catalogo'},{label:category?.title,to:`/categoria/${collection.category}`},{label:collection.name}]}/>
+        <Eyebrow>{collection.brand} · {category?.title}</Eyebrow>
+        <h1>{collection.name}<br/><em>por Ferratta.</em></h1>
+        <p>{collection.description}</p>
+        <div className="collection-detail-actions">
+          <button className="button button-dark" onClick={()=>onQuote(collection.name)}>Solicitar cotización <Icon name="diagonal" size={15}/></button>
+          <a href={collection.originalUrl || '#ficha'} className="text-link" target={collection.originalUrl?'_blank':undefined} rel="noreferrer">Ficha original <Icon name="external" size={14}/></a>
+        </div>
+        <span className="collection-detail-index">COLECCIÓN / {collection.slug.toUpperCase()}</span>
+      </div>
+      <div className="collection-detail-image">
+        {heroImage
+          ? <ImagePanel src={heroImage} alt={`Muestra principal de ${collection.name}`} label="Muestra principal" number="F / 01"/>
+          : <EmptyMedia title={collection.name} subtitle="Fotografía oficial por integrar"/>}
+      </div>
     </section>
-    {models.length>0&&<section className="models-section section-wrap"><div className="models-heading"><SectionHeading eyebrow="Modelos y referencias" title={<>Detalles que hacen<br/><em>cada espacio único.</em></>} text="Los modelos se muestran como referencias del catálogo. Agrega fotografía de tono, muestra y documento técnico en cada ficha."/><span>{String(models.length).padStart(2,'0')} referencias</span></div><div className="models-grid">{models.map((model,index)=><Link className="model-card" to={`/productos/${model.slug}`} key={model.slug}><div className={`model-swatch model-swatch-${index%5}`}><div className="swatch-texture"/><span>{String(index+1).padStart(2,'0')}</span><Icon name="diagonal"/></div><div><span>{collection.name}</span><h3>{model.name}</h3><small>{model.specs || 'Ver información de referencia'}</small></div></Link>)}</div></section>}
-    <section className="collection-photo-band"><ImagePanel src={collection.gallery?.[1] || collection.image || (collection.category==='cortinas'?null:'/images/ferratta-hero.webp')} alt="Imagen conceptual de interior" label="Espacio para fotografía de aplicación" number="F / 02"/><div><Eyebrow>En contexto</Eyebrow><h2>Una superficie.<br/><em>Infinitas posibilidades.</em></h2><p>Integra aquí fotografías de ambientes, acercamientos de textura, muestras de color e instalaciones reales.</p><button className="button button-dark" onClick={()=>onQuote(collection.name)}>Solicitar información <Icon name="diagonal" size={14}/></button></div></section>
-    <section className="page-cta"><div><Eyebrow dark>Asesoría personalizada</Eyebrow><h2>Elige con confianza.<br/><em>Conoce la colección.</em></h2></div><button className="button button-light" onClick={()=>onQuote(collection.name)}>Cotizar {collection.name} <Icon name="diagonal" size={15}/></button></section>
+
+    {samples.length>0&&<section className="collection-samples section-wrap" aria-labelledby="samples-title">
+      <div className="collection-samples-heading">
+        <div>
+          <Eyebrow>Muestrario de acabados</Eyebrow>
+          <h2 id="samples-title">Explora los tonos<br/><em>y las texturas.</em></h2>
+          <p>Conoce las muestras visuales de esta colección. Selecciona una fotografía para ampliarla o consulta un acabado en particular.</p>
+        </div>
+        <span className="collection-samples-count">{String(samples.length).padStart(2,'0')} {namedImageModels.length ? 'REFERENCIAS' : 'MUESTRAS'}</span>
+      </div>
+      <div className="collection-samples-grid">
+        {samples.map((sample,index)=><article className="collection-sample-card" key={sample.slug || `${collection.slug}-sample-${index}`}>
+          <button type="button" className="collection-sample-image" onClick={()=>setSelectedSample(sample)} aria-label={`Ampliar ${sample.name}`}>
+            {sample.image
+              ? <img src={assetUrl(sample.image)} alt={`${collection.name} — ${sample.name}`} loading="lazy"/>
+              : <EmptyMedia title={sample.name} subtitle="Fotografía por integrar"/>}
+            <span className="collection-sample-zoom"><Icon name="diagonal" size={15}/> Ampliar</span>
+            <span className="collection-sample-number">{String(index+1).padStart(2,'0')}</span>
+          </button>
+          <div className="collection-sample-copy">
+            <span>{collection.brand} · {collection.name}</span>
+            <h3>{sample.name}</h3>
+            {sample.details&&<p>{sample.details}</p>}
+            <div className="collection-sample-actions">
+              {sample.slug&&<Link to={`/productos/${sample.slug}`} className="text-link">Ver ficha <Icon name="arrow" size={13}/></Link>}
+              <button type="button" className="text-link" onClick={()=>onQuote(`${collection.name} — ${sample.name}`)}>Consultar acabado <Icon name="diagonal" size={13}/></button>
+            </div>
+          </div>
+        </article>)}
+      </div>
+    </section>}
+
+    <section className="section-wrap collection-content" id="ficha">
+      <div className="collection-description">
+        <Eyebrow>La colección</Eyebrow>
+        <h2>La belleza está<br/><em>en los detalles.</em></h2>
+        <p>{collection.description}</p>
+        {collection.note&&<div className="editorial-note"><strong>Nota de catálogo</strong><span>{collection.note}</span></div>}
+      </div>
+      <div className="collection-specs">
+        <div className="specs-top"><span>Ficha técnica</span><small>{collection.status}</small></div>
+        {collection.specs.length
+          ? collection.specs.map(([label,value])=><div className="spec-row" key={label}><span>{label}</span><strong>{value}</strong></div>)
+          : <div className="spec-empty">Las especificaciones de esta colección se incorporarán aquí a partir de la ficha técnica oficial.</div>}
+        {collection.material&&<div className="spec-row"><span>Material</span><strong>{collection.material}</strong></div>}
+        {collection.finish&&<div className="spec-row"><span>Acabado</span><strong>{collection.finish}</strong></div>}
+      </div>
+    </section>
+
+    <section className="collection-photo-band">
+      {gallery[1] || heroImage
+        ? <ImagePanel src={gallery[1] || heroImage} alt={`Detalle de ${collection.name}`} label="Detalle de la colección" number="F / 02"/>
+        : <EmptyMedia title={collection.name} subtitle="Fotografía de aplicación por integrar"/>}
+      <div>
+        <Eyebrow>En contexto</Eyebrow>
+        <h2>Una superficie.<br/><em>Infinitas posibilidades.</em></h2>
+        <p>Descubre cómo la textura, el tono y el formato de esta colección pueden transformar un espacio.</p>
+        <button className="button button-dark" onClick={()=>onQuote(collection.name)}>Solicitar información <Icon name="diagonal" size={14}/></button>
+      </div>
+    </section>
+
+    <section className="page-cta">
+      <div><Eyebrow dark>Asesoría personalizada</Eyebrow><h2>Elige con confianza.<br/><em>Conoce la colección.</em></h2></div>
+      <button className="button button-light" onClick={()=>onQuote(collection.name)}>Cotizar {collection.name} <Icon name="diagonal" size={15}/></button>
+    </section>
+
+    {selectedSample&&<div className="sample-lightbox" role="dialog" aria-modal="true" aria-label={`Muestra ${selectedSample.name}`} onClick={()=>setSelectedSample(null)}>
+      <button type="button" className="sample-lightbox-close" onClick={()=>setSelectedSample(null)} aria-label="Cerrar"><Icon name="close" size={22}/></button>
+      <div className="sample-lightbox-content" onClick={(event)=>event.stopPropagation()}>
+        {selectedSample.image&&<img src={assetUrl(selectedSample.image)} alt={`${collection.name} — ${selectedSample.name}`}/>}
+        <div className="sample-lightbox-copy"><Eyebrow>{collection.brand} · {collection.name}</Eyebrow><h2>{selectedSample.name}</h2><p>{selectedSample.details || 'Muestra visual de la colección.'}</p><button className="button button-dark" onClick={()=>onQuote(`${collection.name} — ${selectedSample.name}`)}>Consultar este acabado <Icon name="diagonal" size={14}/></button></div>
+      </div>
+    </div>}
   </main>
 }
 

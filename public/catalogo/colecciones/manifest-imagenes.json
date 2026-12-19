@@ -1,0 +1,1514 @@
+{
+  "du-chateau": {
+    "name": "Colección Du Chateau",
+    "page": "https://ferratta.com/Madera/Du-Chateau/Colecci%C3%B3n-Du-Chateau",
+    "files": [
+      {
+        "file": "catalogo/colecciones/du-chateau/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Bravone%20(2)-910x1155.jpg",
+        "size": "245 KB"
+      },
+      {
+        "file": "catalogo/colecciones/du-chateau/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Du%20Chateau/new/Domenico-910x1155.jpg",
+        "size": "199 KB"
+      },
+      {
+        "file": "catalogo/colecciones/du-chateau/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Du%20Chateau/new/Foto%201-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/Du%20Chateau/new/Foto%201-600x400.jpg",
+        "size_bytes": 63219,
+        "sha256": "8ff148b579905484859c435d63744f6e8ddfc430c72d707a502054101355e44d"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "vernal": {
+    "name": "Colección Vernal",
+    "page": "https://ferratta.com/Madera/Du-Chateau/Colecci%C3%B3n-Vernal",
+    "files": [
+      {
+        "file": "catalogo/colecciones/vernal/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/3%20Vernal/Agno-910x1155.jpg",
+        "size": "125 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vernal/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/3%20Vernal/Alpe%20Foppa-910x1155.jpg",
+        "size": "103 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vernal/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/3%20Vernal/Belvedere-910x1155.jpg",
+        "size": "125 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vernal/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/3%20Vernal/Lugano-910x1155.jpg",
+        "size": "149 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vernal/detalle-06.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/3%20Vernal/Montagnola-910x1155.jpg",
+        "size": "150 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vernal/detalle-07.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/3%20Vernal/Monte%20Bre-910x1155.jpg",
+        "size": "186 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vernal/detalle-08.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/American%20Walnut-910x1155.jpg",
+        "size": "198 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vernal/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/du%20chatan%20new/Catalogue%20Vernal%20(2)-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/du%20chatan%20new/Catalogue%20Vernal%20(2)-600x400.jpg",
+        "size_bytes": 89946,
+        "sha256": "4314da5d47ccabcea10aa81b0a8c76de5d89d39ffd1b01405c2f6677c6255192"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "riverstone": {
+    "name": "Colección Riverstone",
+    "page": "https://ferratta.com/Madera/Du-Chateau/Colecci%C3%B3n-Riverstone",
+    "files": [
+      {
+        "file": "catalogo/colecciones/riverstone/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/4%20Riverstone/Danube-910x1155.jpg",
+        "size": "194 KB"
+      },
+      {
+        "file": "catalogo/colecciones/riverstone/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/4%20Riverstone/Lys-910x1155.jpg",
+        "size": "163 KB"
+      },
+      {
+        "file": "catalogo/colecciones/riverstone/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/4%20Riverstone/Sava-910x1155.jpg",
+        "size": "242 KB"
+      },
+      {
+        "file": "catalogo/colecciones/riverstone/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/4%20Riverstone/seine-910x1155.jpg",
+        "size": "141 KB"
+      },
+      {
+        "file": "catalogo/colecciones/riverstone/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/4%20Riverstone/thames-910x1155.jpg",
+        "size": "157 KB"
+      }
+    ],
+    "status": "ya-existian-o-duplicadas"
+  },
+  "global-winds": {
+    "name": "Colección Global Winds",
+    "page": "https://ferratta.com/Madera/Du-Chateau/Coleccion-Global-Winds",
+    "files": [
+      {
+        "file": "catalogo/colecciones/global-winds/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/5%20Global%20Winds/Buran%20Herringbone-910x1155.jpg",
+        "size": "121 KB"
+      },
+      {
+        "file": "catalogo/colecciones/global-winds/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/5%20Global%20Winds/Chinook-910x1155.jpg",
+        "size": "220 KB"
+      },
+      {
+        "file": "catalogo/colecciones/global-winds/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/5%20Global%20Winds/Levante-910x1155.jpg",
+        "size": "208 KB"
+      },
+      {
+        "file": "catalogo/colecciones/global-winds/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/5%20Global%20Winds/Sirocco-910x1155.jpg",
+        "size": "226 KB"
+      },
+      {
+        "file": "catalogo/colecciones/global-winds/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/5%20Global%20Winds/Mistral-910x1155.jpg",
+        "size": "210 KB"
+      },
+      {
+        "file": "catalogo/colecciones/global-winds/detalle-06.jpeg",
+        "url": "https://ferratta.com/image/cache/catalog/Harmattan%20ce.jpg-910x1155.jpeg",
+        "size": "210 KB"
+      },
+      {
+        "file": "catalogo/colecciones/global-winds/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/du%20chatan%20new/Catalogue%20Heritage%20(1)-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/du%20chatan%20new/Catalogue%20Heritage%20(1)-600x400.jpg",
+        "size_bytes": 279738,
+        "sha256": "b7d669775296ab838b3641512bbe926ec18f05f97f99e5975b4cea5ae9805f47"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "terra-wide": {
+    "name": "Colección Terra Wide",
+    "page": "https://ferratta.com/Madera/Du-Chateau/Coleccion-Terra-Wide",
+    "files": [
+      {
+        "file": "catalogo/colecciones/terra-wide/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/6%20Terra/Alpine-910x1155.jpg",
+        "size": "205 KB"
+      },
+      {
+        "file": "catalogo/colecciones/terra-wide/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/6%20Terra/Chaparral-910x1155.jpg",
+        "size": "195 KB"
+      },
+      {
+        "file": "catalogo/colecciones/terra-wide/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/6%20Terra/Savanna-910x1155.jpg",
+        "size": "218 KB"
+      },
+      {
+        "file": "catalogo/colecciones/terra-wide/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/6%20Terra/Taiga-910x1155.jpg",
+        "size": "207 KB"
+      },
+      {
+        "file": "catalogo/colecciones/terra-wide/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Terra%20Wide/1.2-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/Terra%20Wide/1.2-600x400.jpg",
+        "size_bytes": 52514,
+        "sha256": "ea41ee11f6a2323878d6ef754b831a9d1822a7d580ccda493b281e386d6d931c"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "terra-herringbone": {
+    "name": "Colección Herringbone Terra",
+    "page": "https://ferratta.com/Madera/Du-Chateau/Coleccion-Herringbone-Terra",
+    "files": [
+      {
+        "file": "catalogo/colecciones/terra-herringbone/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/6%20Terra/Alpine%20%20Herringbone-910x1155.jpg",
+        "size": "237 KB"
+      },
+      {
+        "file": "catalogo/colecciones/terra-herringbone/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/6%20Terra/Chaparral%20Herringbone-910x1155.jpg",
+        "size": "240 KB"
+      },
+      {
+        "file": "catalogo/colecciones/terra-herringbone/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/6%20Terra/Savanna%20Herringbone-910x1155.jpg",
+        "size": "260 KB"
+      },
+      {
+        "file": "catalogo/colecciones/terra-herringbone/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Piso%20de%20madera/1%20Du%20Chateau/6%20Terra/Taiga%20Herringbone-910x1155.jpg",
+        "size": "238 KB"
+      },
+      {
+        "file": "catalogo/colecciones/terra-herringbone/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Herringbone%20Terra/1.3-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/Herringbone%20Terra/1.3-600x400.jpg",
+        "size_bytes": 66731,
+        "sha256": "290fe104d81818d23f151ee68f9de2c89103fcccf6703c96ee26e46ce97e5191"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "vista-basicos": {
+    "name": "Colección Básicos",
+    "page": "https://ferratta.com/Madera/Vista-Woods/COLECCI%C3%93N-ENCINOS",
+    "files": [
+      {
+        "file": "catalogo/colecciones/vista-basicos/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/new11/Bronze%20Oak%20tit-910x1155.jpg",
+        "size": "225 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-basicos/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/new11/European%20White%20Oak%20tit-910x1155.jpg",
+        "size": "191 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-basicos/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/new11/Natural%20Oak%20tit-910x1155.jpg",
+        "size": "210 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-basicos/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/new11/forest%20oak%20tit-910x1155.jpg",
+        "size": "306 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-basicos/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/new11/shutterstock_234786502-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/new11/shutterstock_234786502-600x400.jpg",
+        "size_bytes": 75656,
+        "sha256": "d6a394aa437e418c2ea95a40ab682b622e9995051910dc9ef29ab57e1ed372ee"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "vista-seasons": {
+    "name": "Colección Seasons",
+    "page": "https://ferratta.com/Vista-Woods",
+    "files": [
+      {
+        "file": "catalogo/colecciones/vista-seasons/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/NATURALES/shutterstock_553185745-300x200.jpg",
+        "size": "21 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-seasons/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/NATURALES/Clear%20Oak%20con%20etiqueta-300x200.jpg",
+        "size": "11 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-seasons/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/new11/shutterstock_234786502-300x200.jpg",
+        "size": "24 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-seasons/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/new11/Bronze%20Oak%20tit-300x200.jpg",
+        "size": "17 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-seasons/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/1-300x200.jpg",
+        "size": "17 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-seasons/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/seasons/1%20Season%20Summer-300x200.jpg",
+        "size": "12 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-seasons/detalle-06.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/pergolas-300x200.jpg",
+        "size": "30 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-seasons/detalle-08.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/nogales/foto-300x200.jpg",
+        "size": "18 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-seasons/detalle-09.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/nogales/Slim%20Walnut-300x200.jpg",
+        "size": "16 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-seasons/detalle-10.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/HERRINGBONE/DSC_674972-1-300x200.jpg",
+        "size": "15 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-seasons/detalle-11.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/HERRINGBONE/Forest%20Herringbone%20ce-300x200.jpg",
+        "size": "14 KB"
+      }
+    ],
+    "status": "ya-existian-o-duplicadas"
+  },
+  "vista-strips": {
+    "name": "Colección Strips",
+    "page": "https://ferratta.com/Vista-Woods",
+    "files": [
+      {
+        "file": "catalogo/colecciones/vista-strips/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/NATURALES/shutterstock_553185745-300x200.jpg",
+        "size": "21 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-strips/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/NATURALES/Clear%20Oak%20con%20etiqueta-300x200.jpg",
+        "size": "11 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-strips/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/new11/shutterstock_234786502-300x200.jpg",
+        "size": "24 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-strips/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/new11/Bronze%20Oak%20tit-300x200.jpg",
+        "size": "17 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-strips/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/1-300x200.jpg",
+        "size": "17 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-strips/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/seasons/1%20Season%20Summer-300x200.jpg",
+        "size": "12 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-strips/detalle-06.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/pergolas-300x200.jpg",
+        "size": "30 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-strips/detalle-08.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/nogales/foto-300x200.jpg",
+        "size": "18 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-strips/detalle-09.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/nogales/Slim%20Walnut-300x200.jpg",
+        "size": "16 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-strips/detalle-10.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/HERRINGBONE/DSC_674972-1-300x200.jpg",
+        "size": "15 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-strips/detalle-11.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/HERRINGBONE/Forest%20Herringbone%20ce-300x200.jpg",
+        "size": "14 KB"
+      }
+    ],
+    "status": "ya-existian-o-duplicadas"
+  },
+  "vista-naturales": {
+    "name": "Colección Naturales",
+    "page": "https://ferratta.com/Madera/Vista-Woods/COLECCI%C3%93N-NOGALES",
+    "files": [
+      {
+        "file": "catalogo/colecciones/vista-naturales/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/NATURALES/Clear%20Oak%20con%20etiqueta-910x1155.jpg",
+        "size": "198 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-naturales/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/NATURALES/Simple%20Oak%20con%20etiqueta-910x1155.jpg",
+        "size": "241 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-naturales/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/NATURALES/Platiunium%20Ash-910x1155.jpg",
+        "size": "195 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-naturales/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/NATURALES/Amabar%20oak%20con%20etiqueta-910x1155.jpg",
+        "size": "322 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-naturales/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/NATURALES/Brown%20Ash%20con%20etiqueta-910x1155.jpg",
+        "size": "284 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-naturales/detalle-06.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/NATURALES/West%20Oak%20con%20etiqueta-910x1155.jpg",
+        "size": "288 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-naturales/detalle-07.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/NATURALES/Light%20oak%20con%20etiqueta-910x1155.jpg",
+        "size": "160 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-naturales/detalle-08.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/NATURALES/Honey%20Oak%20con%20etiqueta-910x1155.jpg",
+        "size": "251 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-naturales/detalle-09.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/NATURALES/Vainilla%20Oak%20ce-910x1155.jpg",
+        "size": "190 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-naturales/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/NATURALES/shutterstock_553185745-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/NATURALES/shutterstock_553185745-600x400.jpg",
+        "size_bytes": 69266,
+        "sha256": "7a526a8d58f33e8b64b16299b2f988a73c091ba05a0c1e5d66fb20e63cff3ba9"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "vista-nogales": {
+    "name": "Colección Nogales",
+    "page": "https://ferratta.com/Madera/Vista-Woods/COLECCION-NOGAL",
+    "files": [
+      {
+        "file": "catalogo/colecciones/vista-nogales/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/nogales/Slim%20Walnut-910x1155.jpg",
+        "size": "159 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-nogales/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/nogales/Native%20Walnut%20ce-910x1155.jpg",
+        "size": "212 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-nogales/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/nogales/Contemporary%20Walnut%20ce-910x1155.jpg",
+        "size": "170 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-nogales/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/nogales/Tobac%20Walnut-910x1155.jpg",
+        "size": "244 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-nogales/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/nogales/foto-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/nogales/foto-600x400.jpg",
+        "size_bytes": 63850,
+        "sha256": "1d640627cdb7bd86b72f694cea20980a7160d5948d4f7c6845adb0d78ffeb11f"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "vista-herringbone": {
+    "name": "Colección Herringbone",
+    "page": "https://ferratta.com/Madera/Vista-Woods/COLECCION-HERRINGBONE",
+    "files": [
+      {
+        "file": "catalogo/colecciones/vista-herringbone/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/HERRINGBONE/Forest%20Herringbone%20ce-910x1155.jpg",
+        "size": "315 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-herringbone/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/HERRINGBONE/Pure%20oak%20-910x1155.jpg",
+        "size": "241 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-herringbone/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/HERRINGBONE/Copia%20de%20Classic%20Oak-910x1155.jpg",
+        "size": "241 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vista-herringbone/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/HERRINGBONE/DSC_674972-1-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/HERRINGBONE/DSC_674972-1-600x400.jpg",
+        "size_bytes": 54117,
+        "sha256": "590949bbac54930d8f865bcf33fb0caf4231b7ff987b6a2f4798d23ab785bb6f"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "vista-slim": {
+    "name": "Colección Slim",
+    "page": "https://ferratta.com/Vista-Woods",
+    "files": [
+      {
+        "file": "catalogo/colecciones/vista-slim/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/nogales/Slim%20Walnut-300x200.jpg",
+        "alt": "COLECCIÓN  NOGALES",
+        "title": "COLECCIÓN  NOGALES",
+        "size_bytes": 16251,
+        "sha256": "63291f2294df0066dfbdfec77fba151a33bc615329efed608f538a56b92d9edc"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "dabo": {
+    "name": "Colección Dabo",
+    "page": "https://ferratta.com/Madera/Dabo/Coleccion-Dabo",
+    "files": [
+      {
+        "file": "catalogo/colecciones/dabo/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/dabo/Kogarashi%20ce-910x1155.jpg",
+        "size": "184 KB"
+      },
+      {
+        "file": "catalogo/colecciones/dabo/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/dabo/Komorebi%20ce-910x1155.jpg",
+        "size": "180 KB"
+      },
+      {
+        "file": "catalogo/colecciones/dabo/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/dabo/Koyo%20ce-910x1155.jpg",
+        "size": "262 KB"
+      },
+      {
+        "file": "catalogo/colecciones/dabo/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/dabo/Satori%20ce-910x1155.jpg",
+        "size": "245 KB"
+      },
+      {
+        "file": "catalogo/colecciones/dabo/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/dabo/Tanizaki%20ce-910x1155.jpg",
+        "size": "189 KB"
+      },
+      {
+        "file": "catalogo/colecciones/dabo/detalle-06.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/dabo/Tsukimi%20ce-910x1155.jpg",
+        "size": "228 KB"
+      },
+      {
+        "file": "catalogo/colecciones/dabo/detalle-07.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/dabo/Yugen%20ce-910x1155.jpg",
+        "size": "238 KB"
+      },
+      {
+        "file": "catalogo/colecciones/dabo/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/dao/456057421_8211195705654762_8017471871330185246_n%20(1)-min-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/dao/456057421_8211195705654762_8017471871330185246_n%20(1)-min-600x400.jpg",
+        "size_bytes": 52320,
+        "sha256": "ea98d7dc01eaf1d77980225fde048b69e247f38a85cd380d7ef962e61777a22e"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "dabo-patterns": {
+    "name": "Dabo Patterns",
+    "page": "https://ferratta.com/Madera/Dabo/Dabo-Patterns",
+    "files": [
+      {
+        "file": "catalogo/colecciones/dabo-patterns/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/dao/patt/Daisen%20etiqueta-910x1155.jpg",
+        "size": "151 KB"
+      },
+      {
+        "file": "catalogo/colecciones/dabo-patterns/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/dao/patt/Biwa%20etiqueta-910x1155.jpg",
+        "size": "189 KB"
+      },
+      {
+        "file": "catalogo/colecciones/dabo-patterns/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/dao/patt/Nara%20etiqueta-910x1155.jpg",
+        "size": "126 KB"
+      },
+      {
+        "file": "catalogo/colecciones/dabo-patterns/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/dao/patt/Tokio%20etiqueta-910x1155.jpg",
+        "size": "152 KB"
+      },
+      {
+        "file": "catalogo/colecciones/dabo-patterns/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/dao/patt/Daisen-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/dao/patt/Daisen-600x400.jpg",
+        "size_bytes": 189368,
+        "sha256": "01417e3159cad99d37a567070ee659547ab0776dfff24df9e6a17def7a0e77af"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "laminado-clasicos": {
+    "name": "Laminados Clásicos",
+    "page": "https://ferratta.com/Pisos-Laminados",
+    "files": [
+      {
+        "file": "catalogo/colecciones/laminado-clasicos/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/LAMINADOS/1%20(1)-300x200.jpg",
+        "size": "19 KB"
+      },
+      {
+        "file": "catalogo/colecciones/laminado-clasicos/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Pisos%20laminados/Clasicos/1%20Oak%20Epic%20Apulien-300x200.jpg",
+        "size": "17 KB"
+      },
+      {
+        "file": "catalogo/colecciones/laminado-clasicos/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/LAMINADOS/select/2%20(1)-300x200.jpg",
+        "size": "26 KB"
+      },
+      {
+        "file": "catalogo/colecciones/laminado-clasicos/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/LAMINADOS/vintage/1%20(2)-300x200.jpg",
+        "size": "16 KB"
+      },
+      {
+        "file": "catalogo/colecciones/laminado-clasicos/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Pisos%20laminados/Vintage/1%20Oak%20Breeze-300x200.jpg",
+        "size": "14 KB"
+      }
+    ],
+    "status": "ya-existian-o-duplicadas"
+  },
+  "laminado-select": {
+    "name": "Laminados Select",
+    "page": "https://ferratta.com/Pisos-Laminados",
+    "files": [
+      {
+        "file": "catalogo/colecciones/laminado-select/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/LAMINADOS/select/2%20(1)-300x200.jpg",
+        "size": "26 KB"
+      },
+      {
+        "file": "catalogo/colecciones/laminado-select/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/LAMINADOS/1%20(1)-300x200.jpg",
+        "size": "19 KB"
+      },
+      {
+        "file": "catalogo/colecciones/laminado-select/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Pisos%20laminados/Clasicos/1%20Oak%20Epic%20Apulien-300x200.jpg",
+        "size": "17 KB"
+      },
+      {
+        "file": "catalogo/colecciones/laminado-select/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/LAMINADOS/vintage/1%20(2)-300x200.jpg",
+        "size": "16 KB"
+      },
+      {
+        "file": "catalogo/colecciones/laminado-select/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Pisos%20laminados/Vintage/1%20Oak%20Breeze-300x200.jpg",
+        "size": "14 KB"
+      }
+    ],
+    "status": "ya-existian-o-duplicadas"
+  },
+  "laminado-vintage": {
+    "name": "Laminados Vintage",
+    "page": "https://ferratta.com/Pisos-Laminados",
+    "files": [
+      {
+        "file": "catalogo/colecciones/laminado-vintage/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/LAMINADOS/vintage/1%20(2)-300x200.jpg",
+        "size": "16 KB"
+      },
+      {
+        "file": "catalogo/colecciones/laminado-vintage/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Pisos%20laminados/Vintage/1%20Oak%20Breeze-300x200.jpg",
+        "size": "14 KB"
+      },
+      {
+        "file": "catalogo/colecciones/laminado-vintage/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/LAMINADOS/1%20(1)-300x200.jpg",
+        "size": "19 KB"
+      },
+      {
+        "file": "catalogo/colecciones/laminado-vintage/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/octavio/Pisos%20laminados/Clasicos/1%20Oak%20Epic%20Apulien-300x200.jpg",
+        "size": "17 KB"
+      },
+      {
+        "file": "catalogo/colecciones/laminado-vintage/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/LAMINADOS/select/2%20(1)-300x200.jpg",
+        "size": "26 KB"
+      }
+    ],
+    "status": "ya-existian-o-duplicadas"
+  },
+  "spc-futura": {
+    "name": "Colección Futura",
+    "page": "https://ferratta.com/Piso-SPC/Colecci%C3%B3n-Futura",
+    "files": [
+      {
+        "file": "catalogo/colecciones/spc-futura/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Piso%20SPC/25%20Futura%20Nomadic-910x1155.jpg",
+        "size": "325 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-futura/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Piso%20SPC/26%20Futura%20Expresso-910x1155.jpg",
+        "size": "254 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-futura/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Piso%20SPC/27%20Futura%20Sterling%20Oak-910x1155.jpg",
+        "size": "191 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-futura/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Piso%20SPC/28%20Futura%20Mineral%20Gray-910x1155.jpg",
+        "size": "272 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-futura/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Piso%20SPC/29%20Futtura%20Silvester-910x1155.jpg",
+        "size": "192 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-futura/detalle-06.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Piso%20SPC/30%20Futura%20Ashalar%20Gray-910x1155.jpg",
+        "size": "173 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-futura/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/0%20Futura%20portada-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/0%20Futura%20portada-600x400.jpg",
+        "size_bytes": 48124,
+        "sha256": "1765194bf9dca3df31d83efd6400cd2e02308652feaaec26d0f39e631cc928bf"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "spc-max": {
+    "name": "Colección Max",
+    "page": "https://ferratta.com/Piso-SPC/coleccion-max",
+    "files": [
+      {
+        "file": "catalogo/colecciones/spc-max/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Coleccion%20MAX/2%20Max%20Colorado%20Rush-910x1155.jpg",
+        "size": "190 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-max/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Coleccion%20MAX/3%20Max%20Banff-910x1155.jpg",
+        "size": "188 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-max/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Coleccion%20MAX/4%20Max%20Parkland-910x1155.jpg",
+        "size": "300 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-max/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Coleccion%20MAX/5%20Max%20Silverstone-910x1155.jpg",
+        "size": "232 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-max/detalle-06.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Coleccion%20MAX/6%20Max%20Ashlar-910x1155.jpg",
+        "size": "145 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-max/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/3%20Max%20%20portada-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/3%20Max%20%20portada-600x400.jpg",
+        "size_bytes": 36459,
+        "sha256": "edd6aae455632ab9397b460483d137e6c7db764ac7ddd0eb6298448542e19e22"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "spc-forest": {
+    "name": "Colección Forest",
+    "page": "https://ferratta.com/Piso-SPC/coleccion-forest",
+    "files": [
+      {
+        "file": "catalogo/colecciones/spc-forest/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Cleccion%20Forest/7%20Forest%20Dalby-910x1155.jpg",
+        "size": "252 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-forest/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Cleccion%20Forest/8%20Forest%20Alberta-910x1155.jpg",
+        "size": "219 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-forest/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Cleccion%20Forest/9%20Forest%20Jasper-910x1155.jpg",
+        "size": "231 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-forest/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Cleccion%20Forest/10%20Forest%20Yosemite-910x1155.jpg",
+        "size": "206 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-forest/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Cleccion%20Forest/11%20Forest%20Delamere-910x1155.jpg",
+        "size": "276 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-forest/detalle-06.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Cleccion%20Forest/12%20Forest%20Tongass-910x1155.jpg",
+        "size": "139 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-forest/detalle-07.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Cleccion%20Forest/13%20Forest%20Tongass-910x1155.jpg",
+        "size": "161 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-forest/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/2%20Forest%20portada-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/2%20Forest%20portada-600x400.jpg",
+        "size_bytes": 50034,
+        "sha256": "e0966d22093076ce4f565042b853e834fc0d50e82957bb45917a7ff37ae23576"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "spc-metropia": {
+    "name": "Colección Metropia SPC",
+    "page": "https://ferratta.com/Piso-SPC/coleccion-metropiaspc",
+    "files": [
+      {
+        "file": "catalogo/colecciones/spc-metropia/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Coleccion%20spc/1%20SPC%20Sunlit%20Siena-910x1155.jpg",
+        "size": "185 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-metropia/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Coleccion%20spc/2%20SPC%20Stone%20Slate%20-910x1155.jpg",
+        "size": "150 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-metropia/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Coleccion%20spc/3%20SPC%20Seashell%20White-910x1155.jpg",
+        "size": "125 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-metropia/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Coleccion%20spc/4%20SPC%20Mountain%20Mist-910x1155.jpg",
+        "size": "210 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-metropia/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Coleccion%20spc/5%20SPC%20Sandy%20Beige-910x1155.jpg",
+        "size": "181 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-metropia/detalle-06.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Coleccion%20spc/6%20SPC%20Alpine%20Ash-910x1155.jpg",
+        "size": "214 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-metropia/detalle-07.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Coleccion%20spc/7%20SPC%20Forerst%20Fern-910x1155.jpg",
+        "size": "190 KB"
+      },
+      {
+        "file": "catalogo/colecciones/spc-metropia/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/1%20Metropia%20%20portada-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/1%20Metropia%20%20portada-600x400.jpg",
+        "size_bytes": 49323,
+        "sha256": "d29a4bd46d8c0f6b02643b10d1798f8867f6379af8c218464a78afbd1b4445b3"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "vinyl-metropia": {
+    "name": "Colección Metropia",
+    "page": "https://ferratta.com/PISOS-DE-VYNIL/COLECCI%C3%93N-AUSTRALIA",
+    "files": [
+      {
+        "file": "catalogo/colecciones/vinyl-metropia/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/COLECCION%20METROPIA/1%20Vista%20LVT%20Alley%20Almond%20-910x1155.jpg",
+        "size": "222 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-metropia/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/COLECCION%20METROPIA/2%20Vista%20LVT%20City%20Cinder-910x1155.jpg",
+        "size": "200 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-metropia/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/COLECCION%20METROPIA/3%20Vista%20LVT%20Downtown%20Dusk-910x1155.jpg",
+        "size": "183 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-metropia/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/COLECCION%20METROPIA/4%20Vista%20LVT%20Loft%20Brown-910x1155.jpg",
+        "size": "180 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-metropia/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/COLECCION%20METROPIA/5%20%20Vista%20LVT%20Metro%20Gray-910x1155.jpg",
+        "size": "171 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-metropia/detalle-06.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/COLECCION%20METROPIA/6%20%20Vista%20LVT%20Sidewalk%20Saddle%20-910x1155.jpg",
+        "size": "211 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-metropia/detalle-07.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/COLECCION%20METROPIA/7%20%20Vista%20LVT%20Skyline%20Slate-910x1155.jpg",
+        "size": "198 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-metropia/detalle-08.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/COLECCION%20METROPIA/8%20Vista%20LVT%20Classic%20Walnut-910x1155.jpg",
+        "size": "254 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-metropia/detalle-09.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/COLECCION%20METROPIA/9%20Vista%20LVT%20Fine%20Walnut-910x1155.jpg",
+        "size": "179 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-metropia/detalle-10.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/COLECCION%20METROPIA/10%20Vista%20LVT%20Urban%20Oak-910x1155.jpg",
+        "size": "237 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-metropia/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/VYNIL/444/1%20(4)-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/VYNIL/444/1%20(4)-600x400.jpg",
+        "size_bytes": 140587,
+        "sha256": "8b746b30f2478589ed5af22e53b1c99c5f242fc869945f36848873557dcb294f"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "vinyl-woodstock": {
+    "name": "Colección Woodstock",
+    "page": "https://ferratta.com/PISOS-DE-VYNIL/COLECCI%C3%93N-WOODSTOCK",
+    "files": [
+      {
+        "file": "catalogo/colecciones/vinyl-woodstock/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/WOODSTOCK/14%20Woodstock%20Shelby-910x1155.jpg",
+        "size": "209 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-woodstock/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/WOODSTOCK/15%20Woodstock%20Vermillon%20-910x1155.jpg",
+        "size": "260 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-woodstock/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/WOODSTOCK/16%20Woodstock%20Storm%20Lake-910x1155.jpg",
+        "size": "203 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-woodstock/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/WOODSTOCK/17%20Woodstock%20Loess%20Hills%20-910x1155.jpg",
+        "size": "197 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-woodstock/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/WOODSTOCK/18%20Woodstock%20Ames-910x1155.jpg",
+        "size": "214 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-woodstock/detalle-06.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/WOODSTOCK/19%20Woodstock%20Albia-910x1155.jpg",
+        "size": "234 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-woodstock/detalle-07.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/WOODSTOCK/20%20Woodstock%20Adele-910x1155.jpg",
+        "size": "215 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-woodstock/detalle-08.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/WOODSTOCK/21%20Woodstock%20Chariton-910x1155.jpg",
+        "size": "202 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-woodstock/detalle-09.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/WOODSTOCK/22%20Woodstock%20Auburn-910x1155.jpg",
+        "size": "197 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-woodstock/detalle-10.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/WOODSTOCK/23%20Woodstock%20Rowe-910x1155.jpg",
+        "size": "149 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-woodstock/detalle-11.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/WOODSTOCK/24%20Woodstock%20Luverne-910x1155.jpg",
+        "size": "192 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-woodstock/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/WOODSTOCK/1%20(2)-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/WOODSTOCK/1%20(2)-600x400.jpg",
+        "size_bytes": 159401,
+        "sha256": "421e2e0a5eec47e4a8e5f57a0a32cfb87f5285408b2b0698b4916c32a7296954"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "vinyl-deluxe-classic": {
+    "name": "Vinyl Deluxe Classic",
+    "page": "https://ferratta.com/PISOS-DE-VYNIL",
+    "files": [
+      {
+        "file": "catalogo/colecciones/vinyl-deluxe-classic/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/VYNIL/444/1%20(4)-300x200.jpg",
+        "size": "23 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-deluxe-classic/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/COLECCION%20METROPIA/1%20Vista%20LVT%20Alley%20Almond%20-300x200.jpg",
+        "size": "14 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-deluxe-classic/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/WOODSTOCK/1%20(2)-300x200.jpg",
+        "size": "25 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-deluxe-classic/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/WOODSTOCK/14%20Woodstock%20Shelby-300x200.jpg",
+        "size": "13 KB"
+      }
+    ],
+    "status": "sin-imagenes-en-pagina-o-no-disponible",
+    "error": ""
+  },
+  "vinyl-luxtech": {
+    "name": "Luxtech 20",
+    "page": "https://ferratta.com/PISOS-DE-VYNIL",
+    "files": [
+      {
+        "file": "catalogo/colecciones/vinyl-luxtech/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/VYNIL/444/1%20(4)-300x200.jpg",
+        "size": "23 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-luxtech/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/COLECCION%20METROPIA/1%20Vista%20LVT%20Alley%20Almond%20-300x200.jpg",
+        "size": "14 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-luxtech/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/WOODSTOCK/1%20(2)-300x200.jpg",
+        "size": "25 KB"
+      },
+      {
+        "file": "catalogo/colecciones/vinyl-luxtech/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/WOODSTOCK/14%20Woodstock%20Shelby-300x200.jpg",
+        "size": "13 KB"
+      }
+    ],
+    "status": "sin-imagenes-en-pagina-o-no-disponible",
+    "error": ""
+  },
+  "cortinas-enrollables": {
+    "name": "Cortinas Enrollables",
+    "page": "https://ferratta.com/Cortinas-enrollables",
+    "files": [
+      {
+        "file": "catalogo/colecciones/cortinas-enrollables/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/black%20out%20de%20luxe/1-300x200.jpg",
+        "size": "23 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-enrollables/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/black%20out%20de%20luxe/2-300x200.jpg",
+        "size": "19 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-enrollables/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Enrollables/2category/1%20med-300x200.jpg",
+        "size": "30 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-enrollables/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Enrollables/2category/Jazmin%20Med-300x200.jpg",
+        "size": "23 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-enrollables/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Enrollables/3category/1%20(2)-300x200.jpg",
+        "size": "24 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-enrollables/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Enrollables/3category/1-300x200.jpg",
+        "size": "26 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-enrollables/detalle-06.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Enrollables/4category/1%20med-300x200.jpg",
+        "size": "21 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-enrollables/detalle-08.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Enrollables/5category/1%20med-300x200.jpg",
+        "size": "28 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-enrollables/detalle-09.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Enrollables/5category/Bali%20med-300x200.jpg",
+        "size": "30 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-enrollables/detalle-10.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Enrollables/6categ/1%20med-300x200.jpg",
+        "size": "29 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-enrollables/detalle-11.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Enrollables/6categ/2-300x200.jpg",
+        "size": "23 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-enrollables/detalle-12.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Enrollables/7ccat/1-300x200.jpg",
+        "size": "24 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-enrollables/detalle-13.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Enrollables/7ccat/Almendra%20med-300x200.jpg",
+        "size": "25 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-enrollables/detalle-14.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Enrollables/9cat/1-300x200.jpg",
+        "size": "25 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-enrollables/detalle-15.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Enrollables/9cat/2-300x200.jpg",
+        "size": "23 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-enrollables/detalle-16.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Enrollables/4category/Luna%20med-300x200.jpg",
+        "alt": "Black out de PVC",
+        "title": "Black out de PVC",
+        "size_bytes": 2831,
+        "sha256": "e86068c03cc4a111e8a2991e85e16e069cbbfbcbac972341fcb1e3ae54afa58d"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "cortinas-duo": {
+    "name": "Colección Duo",
+    "page": "https://ferratta.com/Duo/Colecci%C3%B3n-Duo",
+    "files": [
+      {
+        "file": "catalogo/colecciones/cortinas-duo/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/duo/SLIDE%206-%20med-910x1155.jpg",
+        "size": "177 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-duo/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/duo/SLIDE%208%20%20med-910x1155.jpg",
+        "size": "142 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-duo/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/duo/Duo%20Sala%20Blanca%20med-910x1155.jpg",
+        "size": "139 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-duo/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/duo/SLIDE%205%20-%20med-910x1155.jpg",
+        "size": "206 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-duo/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/duo/SLIDE%204%20%20med-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/duo/SLIDE%204%20%20med-600x400.jpg",
+        "size_bytes": 117687,
+        "sha256": "8da31e3d924ee02cfa4d0a40629d7e196ab95e5faf418332cbcfdc11a7649c52"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "cortinas-celular": {
+    "name": "Colección Celular",
+    "page": "https://ferratta.com/Celular/Colecci%C3%B3n-Celular",
+    "files": [
+      {
+        "file": "catalogo/colecciones/cortinas-celular/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/cell/big%2003%20med-910x1155.jpg",
+        "size": "179 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-celular/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/cell/big%2004%20med-910x1155.jpg",
+        "size": "126 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-celular/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/cell/CELL-041-med-910x1155.jpg",
+        "size": "168 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-celular/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/cell/big%2005%20med-910x1155.jpg",
+        "size": "160 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-celular/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/cell/big%2006%20med-910x1155.jpg",
+        "size": "111 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-celular/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/cell/big%2007%20med-910x1155.jpg",
+        "size": "146 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-celular/detalle-06.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/cell/big%2001%20med-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/cell/big%2001%20med-600x400.jpg",
+        "size_bytes": 207308,
+        "sha256": "c6310108260b423eb3077567b7e4e268791be263b79957a8cd1148f4d0908669"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "cortinas-shangri-la": {
+    "name": "Colección Shangri-La",
+    "page": "https://ferratta.com/Shangri-La/Colecci%C3%B3n-Shangri-La",
+    "files": [
+      {
+        "file": "catalogo/colecciones/cortinas-shangri-la/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Shangri/med_7-910x1155.jpg",
+        "size": "119 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-shangri-la/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Shangri/med_6-910x1155.jpg",
+        "size": "115 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-shangri-la/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Shangri/med_5-910x1155.jpg",
+        "size": "125 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-shangri-la/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Shangri/med_4-910x1155.jpg",
+        "size": "134 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-shangri-la/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Shangri/med_3-910x1155.jpg",
+        "size": "136 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-shangri-la/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Shangri/med_2-910x1155.jpg",
+        "size": "132 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-shangri-la/detalle-06.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Shangri/med_1-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/Shangri/med_1-600x400.jpg",
+        "size_bytes": 60682,
+        "sha256": "0dbaf3cb9258a203d3859251b8245528cd6dfa58bdf82750f75cfef4432434b1"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "cortinas-balet": {
+    "name": "Colección Balet",
+    "page": "https://ferratta.com/Balet/Colecci%C3%B3n-Balet",
+    "files": [
+      {
+        "file": "catalogo/colecciones/cortinas-balet/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Balet/2-910x1155.jpg",
+        "size": "174 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-balet/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Balet/3-910x1155.jpg",
+        "size": "135 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-balet/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Balet/4-910x1155.jpg",
+        "size": "130 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-balet/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Balet/5-910x1155.jpg",
+        "size": "164 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-balet/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Balet/6-910x1155.jpg",
+        "size": "190 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-balet/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Balet/7-910x1155.jpg",
+        "size": "181 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-balet/detalle-06.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Balet/8-910x1155.jpg",
+        "size": "139 KB"
+      },
+      {
+        "file": "catalogo/colecciones/cortinas-balet/detalle-07.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Balet/1-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/Balet/1-600x400.jpg",
+        "size_bytes": 83146,
+        "sha256": "6195878315f713ede88b16215c63a6d1e7eb715d43af36c6f719a0bc7f2d9028"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "persianas-madera": {
+    "name": "Persianas de madera",
+    "page": "https://ferratta.com/Maderas/Colecci%C3%B3n-Maderas",
+    "files": [
+      {
+        "file": "catalogo/colecciones/persianas-madera/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Maderas/2%20(1)-910x1155.jpg",
+        "size": "219 KB"
+      },
+      {
+        "file": "catalogo/colecciones/persianas-madera/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Maderas/3%20(1)-910x1155.jpg",
+        "size": "186 KB"
+      },
+      {
+        "file": "catalogo/colecciones/persianas-madera/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Maderas/4%20(1)-910x1155.jpg",
+        "size": "127 KB"
+      },
+      {
+        "file": "catalogo/colecciones/persianas-madera/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Maderas/5%20(1)-910x1155.jpg",
+        "size": "210 KB"
+      },
+      {
+        "file": "catalogo/colecciones/persianas-madera/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Maderas/6%20(1)-910x1155.jpg",
+        "size": "171 KB"
+      },
+      {
+        "file": "catalogo/colecciones/persianas-madera/detalle-06.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Maderas/7%20(1)-910x1155.jpg",
+        "size": "171 KB"
+      },
+      {
+        "file": "catalogo/colecciones/persianas-madera/detalle-07.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Maderas/8%20(1)-910x1155.jpg",
+        "size": "166 KB"
+      },
+      {
+        "file": "catalogo/colecciones/persianas-madera/detalle-08.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Maderas/9-910x1155.jpg",
+        "size": "146 KB"
+      },
+      {
+        "file": "catalogo/colecciones/persianas-madera/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/Maderas/1%20(1)-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/Maderas/1%20(1)-600x400.jpg",
+        "size_bytes": 60625,
+        "sha256": "582492ab848ee6a6a6005ab162214a3588f5be8223db89e997e763904fae6122"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "cortinas-romana": {
+    "name": "Cortina Romana",
+    "page": "https://ferratta.com/Romana/Colecci%C3%B3n-Romana",
+    "files": [],
+    "status": "sin-imagenes-en-pagina-o-no-disponible",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "persianas-aluminio": {
+    "name": "Persianas de aluminio",
+    "page": "https://ferratta.com/Horizontales-de-Aluminio/Colecci%C3%B3n-Horizontales-de-Aluminio",
+    "files": [
+      {
+        "file": "catalogo/colecciones/persianas-aluminio/cover.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/ALUMINIO/2-910x1155.jpg",
+        "size": "126 KB"
+      },
+      {
+        "file": "catalogo/colecciones/persianas-aluminio/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/ALUMINIO/3-910x1155.jpg",
+        "size": "119 KB"
+      },
+      {
+        "file": "catalogo/colecciones/persianas-aluminio/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/ALUMINIO/4-910x1155.jpg",
+        "size": "183 KB"
+      },
+      {
+        "file": "catalogo/colecciones/persianas-aluminio/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/ALUMINIO/5-910x1155.jpg",
+        "size": "202 KB"
+      },
+      {
+        "file": "catalogo/colecciones/persianas-aluminio/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/ALUMINIO/6-910x1155.jpg",
+        "size": "201 KB"
+      },
+      {
+        "file": "catalogo/colecciones/persianas-aluminio/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/ALUMINIO/6%20med-910x1155.jpg",
+        "size": "169 KB"
+      },
+      {
+        "file": "catalogo/colecciones/persianas-aluminio/detalle-06.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/ALUMINIO/7-910x1155.jpg",
+        "size": "211 KB"
+      },
+      {
+        "file": "catalogo/colecciones/persianas-aluminio/detalle-07.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/ALUMINIO/8-910x1155.jpg",
+        "size": "136 KB"
+      },
+      {
+        "file": "catalogo/colecciones/persianas-aluminio/detalle-08.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/ALUMINIO/9-910x1155.jpg",
+        "size": "205 KB"
+      },
+      {
+        "file": "catalogo/colecciones/persianas-aluminio/detalle-09.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/ALUMINIO/1-600x400.jpg",
+        "alt": "",
+        "title": "https://ferratta.com/image/cache/catalog/ALUMINIO/1-600x400.jpg",
+        "size_bytes": 264374,
+        "sha256": "42e635b3da3d42ad165b48c4dd6ba2691c211dc752ea98841e7325ca1db5fbd6"
+      }
+    ],
+    "status": "actualizado"
+  },
+  "confeccion-tela": {
+    "name": "Confección de tela",
+    "page": "https://ferratta.com/Confecci%C3%B3n-de-tela",
+    "files": [
+      {
+        "file": "catalogo/colecciones/confeccion-tela/cover.png",
+        "url": "https://ferratta.com/image/cache/catalog/atela/111/1-300x200.png",
+        "size": "97 KB"
+      },
+      {
+        "file": "catalogo/colecciones/confeccion-tela/detalle-01.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/atela/111/Botero-300x200.jpg",
+        "size": "34 KB"
+      },
+      {
+        "file": "catalogo/colecciones/confeccion-tela/detalle-02.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/atela/222/1%20(1)-300x200.jpg",
+        "size": "34 KB"
+      },
+      {
+        "file": "catalogo/colecciones/confeccion-tela/detalle-03.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/atela/222/Brian-300x200.jpg",
+        "size": "20 KB"
+      },
+      {
+        "file": "catalogo/colecciones/confeccion-tela/detalle-04.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/atela/333/3%20(2)-300x200.jpg",
+        "size": "26 KB"
+      },
+      {
+        "file": "catalogo/colecciones/confeccion-tela/detalle-05.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/atela/333/Picasso-300x200.jpg",
+        "size": "31 KB"
+      },
+      {
+        "file": "catalogo/colecciones/confeccion-tela/detalle-06.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/atela/444/5%20(2)-300x200.jpg",
+        "size": "31 KB"
+      },
+      {
+        "file": "catalogo/colecciones/confeccion-tela/detalle-07.jpg",
+        "url": "https://ferratta.com/image/cache/catalog/atela/444/Dickens-300x200.jpg",
+        "size": "24 KB"
+      }
+    ],
+    "status": "ya-existian-o-duplicadas"
+  }
+}

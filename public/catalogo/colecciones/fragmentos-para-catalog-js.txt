@@ -1,0 +1,135 @@
+// Colección Du Chateau · C('du-chateau', ...)
+image: "/catalogo/colecciones/du-chateau/cover.jpg",
+gallery: ["/catalogo/colecciones/du-chateau/cover.jpg", "/catalogo/colecciones/du-chateau/detalle-01.jpg", "/catalogo/colecciones/du-chateau/detalle-02.jpg"],
+
+// Colección Vernal · C('vernal', ...)
+image: "/catalogo/colecciones/vernal/cover.jpg",
+gallery: ["/catalogo/colecciones/vernal/cover.jpg", "/catalogo/colecciones/vernal/detalle-01.jpg", "/catalogo/colecciones/vernal/detalle-02.jpg", "/catalogo/colecciones/vernal/detalle-03.jpg", "/catalogo/colecciones/vernal/detalle-05.jpg", "/catalogo/colecciones/vernal/detalle-06.jpg", "/catalogo/colecciones/vernal/detalle-07.jpg", "/catalogo/colecciones/vernal/detalle-08.jpg"],
+
+// Colección Riverstone · C('riverstone', ...)
+image: "/catalogo/colecciones/riverstone/detalle-01.jpg",
+gallery: ["/catalogo/colecciones/riverstone/detalle-01.jpg", "/catalogo/colecciones/riverstone/detalle-02.jpg", "/catalogo/colecciones/riverstone/detalle-03.jpg", "/catalogo/colecciones/riverstone/detalle-04.jpg", "/catalogo/colecciones/riverstone/detalle-05.jpg"],
+
+// Colección Global Winds · C('global-winds', ...)
+image: "/catalogo/colecciones/global-winds/cover.jpg",
+gallery: ["/catalogo/colecciones/global-winds/cover.jpg", "/catalogo/colecciones/global-winds/detalle-01.jpg", "/catalogo/colecciones/global-winds/detalle-02.jpg", "/catalogo/colecciones/global-winds/detalle-03.jpg", "/catalogo/colecciones/global-winds/detalle-04.jpg", "/catalogo/colecciones/global-winds/detalle-05.jpg", "/catalogo/colecciones/global-winds/detalle-06.jpeg"],
+
+// Colección Terra Wide · C('terra-wide', ...)
+image: "/catalogo/colecciones/terra-wide/cover.jpg",
+gallery: ["/catalogo/colecciones/terra-wide/cover.jpg", "/catalogo/colecciones/terra-wide/detalle-01.jpg", "/catalogo/colecciones/terra-wide/detalle-02.jpg", "/catalogo/colecciones/terra-wide/detalle-03.jpg", "/catalogo/colecciones/terra-wide/detalle-04.jpg"],
+
+// Colección Herringbone Terra · C('terra-herringbone', ...)
+image: "/catalogo/colecciones/terra-herringbone/cover.jpg",
+gallery: ["/catalogo/colecciones/terra-herringbone/cover.jpg", "/catalogo/colecciones/terra-herringbone/detalle-01.jpg", "/catalogo/colecciones/terra-herringbone/detalle-02.jpg", "/catalogo/colecciones/terra-herringbone/detalle-03.jpg", "/catalogo/colecciones/terra-herringbone/detalle-04.jpg"],
+
+// Colección Básicos · C('vista-basicos', ...)
+image: "/catalogo/colecciones/vista-basicos/cover.jpg",
+gallery: ["/catalogo/colecciones/vista-basicos/cover.jpg", "/catalogo/colecciones/vista-basicos/detalle-01.jpg", "/catalogo/colecciones/vista-basicos/detalle-02.jpg", "/catalogo/colecciones/vista-basicos/detalle-03.jpg", "/catalogo/colecciones/vista-basicos/detalle-04.jpg"],
+
+// Colección Seasons · C('vista-seasons', ...)
+image: "/catalogo/colecciones/vista-seasons/cover.jpg",
+gallery: ["/catalogo/colecciones/vista-seasons/cover.jpg", "/catalogo/colecciones/vista-seasons/detalle-01.jpg", "/catalogo/colecciones/vista-seasons/detalle-02.jpg", "/catalogo/colecciones/vista-seasons/detalle-03.jpg", "/catalogo/colecciones/vista-seasons/detalle-04.jpg", "/catalogo/colecciones/vista-seasons/detalle-05.jpg", "/catalogo/colecciones/vista-seasons/detalle-06.jpg", "/catalogo/colecciones/vista-seasons/detalle-08.jpg", "/catalogo/colecciones/vista-seasons/detalle-09.jpg", "/catalogo/colecciones/vista-seasons/detalle-10.jpg", "/catalogo/colecciones/vista-seasons/detalle-11.jpg"],
+
+// Colección Strips · C('vista-strips', ...)
+image: "/catalogo/colecciones/vista-strips/cover.jpg",
+gallery: ["/catalogo/colecciones/vista-strips/cover.jpg", "/catalogo/colecciones/vista-strips/detalle-01.jpg", "/catalogo/colecciones/vista-strips/detalle-02.jpg", "/catalogo/colecciones/vista-strips/detalle-03.jpg", "/catalogo/colecciones/vista-strips/detalle-04.jpg", "/catalogo/colecciones/vista-strips/detalle-05.jpg", "/catalogo/colecciones/vista-strips/detalle-06.jpg", "/catalogo/colecciones/vista-strips/detalle-08.jpg", "/catalogo/colecciones/vista-strips/detalle-09.jpg", "/catalogo/colecciones/vista-strips/detalle-10.jpg", "/catalogo/colecciones/vista-strips/detalle-11.jpg"],
+
+// Colección Naturales · C('vista-naturales', ...)
+image: "/catalogo/colecciones/vista-naturales/cover.jpg",
+gallery: ["/catalogo/colecciones/vista-naturales/cover.jpg", "/catalogo/colecciones/vista-naturales/detalle-01.jpg", "/catalogo/colecciones/vista-naturales/detalle-02.jpg", "/catalogo/colecciones/vista-naturales/detalle-03.jpg", "/catalogo/colecciones/vista-naturales/detalle-04.jpg", "/catalogo/colecciones/vista-naturales/detalle-05.jpg", "/catalogo/colecciones/vista-naturales/detalle-06.jpg", "/catalogo/colecciones/vista-naturales/detalle-07.jpg", "/catalogo/colecciones/vista-naturales/detalle-08.jpg", "/catalogo/colecciones/vista-naturales/detalle-09.jpg"],
+
+// Colección Nogales · C('vista-nogales', ...)
+image: "/catalogo/colecciones/vista-nogales/cover.jpg",
+gallery: ["/catalogo/colecciones/vista-nogales/cover.jpg", "/catalogo/colecciones/vista-nogales/detalle-01.jpg", "/catalogo/colecciones/vista-nogales/detalle-02.jpg", "/catalogo/colecciones/vista-nogales/detalle-03.jpg", "/catalogo/colecciones/vista-nogales/detalle-04.jpg"],
+
+// Colección Herringbone · C('vista-herringbone', ...)
+image: "/catalogo/colecciones/vista-herringbone/cover.jpg",
+gallery: ["/catalogo/colecciones/vista-herringbone/cover.jpg", "/catalogo/colecciones/vista-herringbone/detalle-01.jpg", "/catalogo/colecciones/vista-herringbone/detalle-02.jpg", "/catalogo/colecciones/vista-herringbone/detalle-03.jpg"],
+
+// Colección Slim · C('vista-slim', ...)
+image: "/catalogo/colecciones/vista-slim/cover.jpg",
+gallery: ["/catalogo/colecciones/vista-slim/cover.jpg"],
+
+// Colección Dabo · C('dabo', ...)
+image: "/catalogo/colecciones/dabo/cover.jpg",
+gallery: ["/catalogo/colecciones/dabo/cover.jpg", "/catalogo/colecciones/dabo/detalle-01.jpg", "/catalogo/colecciones/dabo/detalle-02.jpg", "/catalogo/colecciones/dabo/detalle-03.jpg", "/catalogo/colecciones/dabo/detalle-04.jpg", "/catalogo/colecciones/dabo/detalle-05.jpg", "/catalogo/colecciones/dabo/detalle-06.jpg", "/catalogo/colecciones/dabo/detalle-07.jpg"],
+
+// Dabo Patterns · C('dabo-patterns', ...)
+image: "/catalogo/colecciones/dabo-patterns/cover.jpg",
+gallery: ["/catalogo/colecciones/dabo-patterns/cover.jpg", "/catalogo/colecciones/dabo-patterns/detalle-01.jpg", "/catalogo/colecciones/dabo-patterns/detalle-02.jpg", "/catalogo/colecciones/dabo-patterns/detalle-03.jpg", "/catalogo/colecciones/dabo-patterns/detalle-04.jpg"],
+
+// Laminados Clásicos · C('laminado-clasicos', ...)
+image: "/catalogo/colecciones/laminado-clasicos/cover.jpg",
+gallery: ["/catalogo/colecciones/laminado-clasicos/cover.jpg", "/catalogo/colecciones/laminado-clasicos/detalle-01.jpg", "/catalogo/colecciones/laminado-clasicos/detalle-02.jpg", "/catalogo/colecciones/laminado-clasicos/detalle-04.jpg", "/catalogo/colecciones/laminado-clasicos/detalle-05.jpg"],
+
+// Laminados Select · C('laminado-select', ...)
+image: "/catalogo/colecciones/laminado-select/cover.jpg",
+gallery: ["/catalogo/colecciones/laminado-select/cover.jpg", "/catalogo/colecciones/laminado-select/detalle-02.jpg", "/catalogo/colecciones/laminado-select/detalle-03.jpg", "/catalogo/colecciones/laminado-select/detalle-04.jpg", "/catalogo/colecciones/laminado-select/detalle-05.jpg"],
+
+// Laminados Vintage · C('laminado-vintage', ...)
+image: "/catalogo/colecciones/laminado-vintage/cover.jpg",
+gallery: ["/catalogo/colecciones/laminado-vintage/cover.jpg", "/catalogo/colecciones/laminado-vintage/detalle-01.jpg", "/catalogo/colecciones/laminado-vintage/detalle-02.jpg", "/catalogo/colecciones/laminado-vintage/detalle-03.jpg", "/catalogo/colecciones/laminado-vintage/detalle-04.jpg"],
+
+// Colección Futura · C('spc-futura', ...)
+image: "/catalogo/colecciones/spc-futura/cover.jpg",
+gallery: ["/catalogo/colecciones/spc-futura/cover.jpg", "/catalogo/colecciones/spc-futura/detalle-01.jpg", "/catalogo/colecciones/spc-futura/detalle-02.jpg", "/catalogo/colecciones/spc-futura/detalle-03.jpg", "/catalogo/colecciones/spc-futura/detalle-04.jpg", "/catalogo/colecciones/spc-futura/detalle-05.jpg", "/catalogo/colecciones/spc-futura/detalle-06.jpg"],
+
+// Colección Max · C('spc-max', ...)
+image: "/catalogo/colecciones/spc-max/cover.jpg",
+gallery: ["/catalogo/colecciones/spc-max/cover.jpg", "/catalogo/colecciones/spc-max/detalle-02.jpg", "/catalogo/colecciones/spc-max/detalle-03.jpg", "/catalogo/colecciones/spc-max/detalle-04.jpg", "/catalogo/colecciones/spc-max/detalle-05.jpg", "/catalogo/colecciones/spc-max/detalle-06.jpg"],
+
+// Colección Forest · C('spc-forest', ...)
+image: "/catalogo/colecciones/spc-forest/cover.jpg",
+gallery: ["/catalogo/colecciones/spc-forest/cover.jpg", "/catalogo/colecciones/spc-forest/detalle-01.jpg", "/catalogo/colecciones/spc-forest/detalle-02.jpg", "/catalogo/colecciones/spc-forest/detalle-03.jpg", "/catalogo/colecciones/spc-forest/detalle-04.jpg", "/catalogo/colecciones/spc-forest/detalle-05.jpg", "/catalogo/colecciones/spc-forest/detalle-06.jpg", "/catalogo/colecciones/spc-forest/detalle-07.jpg"],
+
+// Colección Metropia SPC · C('spc-metropia', ...)
+image: "/catalogo/colecciones/spc-metropia/cover.jpg",
+gallery: ["/catalogo/colecciones/spc-metropia/cover.jpg", "/catalogo/colecciones/spc-metropia/detalle-01.jpg", "/catalogo/colecciones/spc-metropia/detalle-02.jpg", "/catalogo/colecciones/spc-metropia/detalle-03.jpg", "/catalogo/colecciones/spc-metropia/detalle-04.jpg", "/catalogo/colecciones/spc-metropia/detalle-05.jpg", "/catalogo/colecciones/spc-metropia/detalle-06.jpg", "/catalogo/colecciones/spc-metropia/detalle-07.jpg"],
+
+// Colección Metropia · C('vinyl-metropia', ...)
+image: "/catalogo/colecciones/vinyl-metropia/cover.jpg",
+gallery: ["/catalogo/colecciones/vinyl-metropia/cover.jpg", "/catalogo/colecciones/vinyl-metropia/detalle-01.jpg", "/catalogo/colecciones/vinyl-metropia/detalle-02.jpg", "/catalogo/colecciones/vinyl-metropia/detalle-03.jpg", "/catalogo/colecciones/vinyl-metropia/detalle-04.jpg", "/catalogo/colecciones/vinyl-metropia/detalle-05.jpg", "/catalogo/colecciones/vinyl-metropia/detalle-06.jpg", "/catalogo/colecciones/vinyl-metropia/detalle-07.jpg", "/catalogo/colecciones/vinyl-metropia/detalle-08.jpg", "/catalogo/colecciones/vinyl-metropia/detalle-09.jpg", "/catalogo/colecciones/vinyl-metropia/detalle-10.jpg"],
+
+// Colección Woodstock · C('vinyl-woodstock', ...)
+image: "/catalogo/colecciones/vinyl-woodstock/cover.jpg",
+gallery: ["/catalogo/colecciones/vinyl-woodstock/cover.jpg", "/catalogo/colecciones/vinyl-woodstock/detalle-01.jpg", "/catalogo/colecciones/vinyl-woodstock/detalle-02.jpg", "/catalogo/colecciones/vinyl-woodstock/detalle-03.jpg", "/catalogo/colecciones/vinyl-woodstock/detalle-04.jpg", "/catalogo/colecciones/vinyl-woodstock/detalle-05.jpg", "/catalogo/colecciones/vinyl-woodstock/detalle-06.jpg", "/catalogo/colecciones/vinyl-woodstock/detalle-07.jpg", "/catalogo/colecciones/vinyl-woodstock/detalle-08.jpg", "/catalogo/colecciones/vinyl-woodstock/detalle-09.jpg", "/catalogo/colecciones/vinyl-woodstock/detalle-10.jpg", "/catalogo/colecciones/vinyl-woodstock/detalle-11.jpg"],
+
+// Vinyl Deluxe Classic · C('vinyl-deluxe-classic', ...)
+image: "/catalogo/colecciones/vinyl-deluxe-classic/cover.jpg",
+gallery: ["/catalogo/colecciones/vinyl-deluxe-classic/cover.jpg", "/catalogo/colecciones/vinyl-deluxe-classic/detalle-01.jpg", "/catalogo/colecciones/vinyl-deluxe-classic/detalle-02.jpg", "/catalogo/colecciones/vinyl-deluxe-classic/detalle-03.jpg"],
+
+// Luxtech 20 · C('vinyl-luxtech', ...)
+image: "/catalogo/colecciones/vinyl-luxtech/cover.jpg",
+gallery: ["/catalogo/colecciones/vinyl-luxtech/cover.jpg", "/catalogo/colecciones/vinyl-luxtech/detalle-01.jpg", "/catalogo/colecciones/vinyl-luxtech/detalle-02.jpg", "/catalogo/colecciones/vinyl-luxtech/detalle-03.jpg"],
+
+// Cortinas Enrollables · C('cortinas-enrollables', ...)
+image: "/catalogo/colecciones/cortinas-enrollables/cover.jpg",
+gallery: ["/catalogo/colecciones/cortinas-enrollables/cover.jpg", "/catalogo/colecciones/cortinas-enrollables/detalle-01.jpg", "/catalogo/colecciones/cortinas-enrollables/detalle-02.jpg", "/catalogo/colecciones/cortinas-enrollables/detalle-03.jpg", "/catalogo/colecciones/cortinas-enrollables/detalle-04.jpg", "/catalogo/colecciones/cortinas-enrollables/detalle-05.jpg", "/catalogo/colecciones/cortinas-enrollables/detalle-06.jpg", "/catalogo/colecciones/cortinas-enrollables/detalle-08.jpg", "/catalogo/colecciones/cortinas-enrollables/detalle-09.jpg", "/catalogo/colecciones/cortinas-enrollables/detalle-10.jpg", "/catalogo/colecciones/cortinas-enrollables/detalle-11.jpg", "/catalogo/colecciones/cortinas-enrollables/detalle-12.jpg", "/catalogo/colecciones/cortinas-enrollables/detalle-13.jpg", "/catalogo/colecciones/cortinas-enrollables/detalle-14.jpg", "/catalogo/colecciones/cortinas-enrollables/detalle-15.jpg", "/catalogo/colecciones/cortinas-enrollables/detalle-16.jpg"],
+
+// Colección Duo · C('cortinas-duo', ...)
+image: "/catalogo/colecciones/cortinas-duo/cover.jpg",
+gallery: ["/catalogo/colecciones/cortinas-duo/cover.jpg", "/catalogo/colecciones/cortinas-duo/detalle-01.jpg", "/catalogo/colecciones/cortinas-duo/detalle-02.jpg", "/catalogo/colecciones/cortinas-duo/detalle-03.jpg", "/catalogo/colecciones/cortinas-duo/detalle-04.jpg"],
+
+// Colección Celular · C('cortinas-celular', ...)
+image: "/catalogo/colecciones/cortinas-celular/cover.jpg",
+gallery: ["/catalogo/colecciones/cortinas-celular/cover.jpg", "/catalogo/colecciones/cortinas-celular/detalle-01.jpg", "/catalogo/colecciones/cortinas-celular/detalle-02.jpg", "/catalogo/colecciones/cortinas-celular/detalle-03.jpg", "/catalogo/colecciones/cortinas-celular/detalle-04.jpg", "/catalogo/colecciones/cortinas-celular/detalle-05.jpg", "/catalogo/colecciones/cortinas-celular/detalle-06.jpg"],
+
+// Colección Shangri-La · C('cortinas-shangri-la', ...)
+image: "/catalogo/colecciones/cortinas-shangri-la/cover.jpg",
+gallery: ["/catalogo/colecciones/cortinas-shangri-la/cover.jpg", "/catalogo/colecciones/cortinas-shangri-la/detalle-01.jpg", "/catalogo/colecciones/cortinas-shangri-la/detalle-02.jpg", "/catalogo/colecciones/cortinas-shangri-la/detalle-03.jpg", "/catalogo/colecciones/cortinas-shangri-la/detalle-04.jpg", "/catalogo/colecciones/cortinas-shangri-la/detalle-05.jpg", "/catalogo/colecciones/cortinas-shangri-la/detalle-06.jpg"],
+
+// Colección Balet · C('cortinas-balet', ...)
+image: "/catalogo/colecciones/cortinas-balet/cover.jpg",
+gallery: ["/catalogo/colecciones/cortinas-balet/cover.jpg", "/catalogo/colecciones/cortinas-balet/detalle-01.jpg", "/catalogo/colecciones/cortinas-balet/detalle-02.jpg", "/catalogo/colecciones/cortinas-balet/detalle-03.jpg", "/catalogo/colecciones/cortinas-balet/detalle-04.jpg", "/catalogo/colecciones/cortinas-balet/detalle-05.jpg", "/catalogo/colecciones/cortinas-balet/detalle-06.jpg", "/catalogo/colecciones/cortinas-balet/detalle-07.jpg"],
+
+// Persianas de madera · C('persianas-madera', ...)
+image: "/catalogo/colecciones/persianas-madera/cover.jpg",
+gallery: ["/catalogo/colecciones/persianas-madera/cover.jpg", "/catalogo/colecciones/persianas-madera/detalle-01.jpg", "/catalogo/colecciones/persianas-madera/detalle-02.jpg", "/catalogo/colecciones/persianas-madera/detalle-03.jpg", "/catalogo/colecciones/persianas-madera/detalle-04.jpg", "/catalogo/colecciones/persianas-madera/detalle-05.jpg", "/catalogo/colecciones/persianas-madera/detalle-06.jpg", "/catalogo/colecciones/persianas-madera/detalle-07.jpg", "/catalogo/colecciones/persianas-madera/detalle-08.jpg"],
+
+// Persianas de aluminio · C('persianas-aluminio', ...)
+image: "/catalogo/colecciones/persianas-aluminio/cover.jpg",
+gallery: ["/catalogo/colecciones/persianas-aluminio/cover.jpg", "/catalogo/colecciones/persianas-aluminio/detalle-01.jpg", "/catalogo/colecciones/persianas-aluminio/detalle-02.jpg", "/catalogo/colecciones/persianas-aluminio/detalle-03.jpg", "/catalogo/colecciones/persianas-aluminio/detalle-04.jpg", "/catalogo/colecciones/persianas-aluminio/detalle-05.jpg", "/catalogo/colecciones/persianas-aluminio/detalle-06.jpg", "/catalogo/colecciones/persianas-aluminio/detalle-07.jpg", "/catalogo/colecciones/persianas-aluminio/detalle-08.jpg", "/catalogo/colecciones/persianas-aluminio/detalle-09.jpg"],
+
+// Confección de tela · C('confeccion-tela', ...)
+image: "/catalogo/colecciones/confeccion-tela/cover.png",
+gallery: ["/catalogo/colecciones/confeccion-tela/cover.png", "/catalogo/colecciones/confeccion-tela/detalle-01.jpg", "/catalogo/colecciones/confeccion-tela/detalle-02.jpg", "/catalogo/colecciones/confeccion-tela/detalle-03.jpg", "/catalogo/colecciones/confeccion-tela/detalle-04.jpg", "/catalogo/colecciones/confeccion-tela/detalle-05.jpg", "/catalogo/colecciones/confeccion-tela/detalle-06.jpg", "/catalogo/colecciones/confeccion-tela/detalle-07.jpg"],
